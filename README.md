@@ -26,4 +26,4 @@ https://www.edaplayground.com/x/YmTz
 The testbench successfully generates 20 random operations. The scoreboard automatically flags any mismatches. 
 (See `simulation_log.txt` for the full output)
 
-*Created by Khadija Javed 
+Created by Khadija Javed 
