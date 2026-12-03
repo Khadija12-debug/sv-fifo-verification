@@ -1,0 +1,89 @@
+  Linux kernel '7.0.0-30-generic' is not supported.
+  Supported versions are
+   Linux_aarch64: 4.*, 5.*
+   Linux_x86: 3.10*, 4.*, 5.*, 6.*
+   Ubuntu: 3.0*, 3.1*, 4.4*, 4.1*, and 5.*
+   Suse32: 3.0*, 3.12*, 4.*, and 5.*
+
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP1_Full64 -- Wed Dec  2 12:17:56 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'design.sv'
+Parsing design file 'testbench.sv'
+Top Level Modules:
+       testbench
+TimeScale is 1 ns / 1 ns
+Starting vcs inline pass...
+3 modules and 0 UDP read.
+recompiling module sync_fifo
+recompiling module fifo_if
+recompiling module testbench
+All of 3 modules done
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib -L/apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib  -Wl,-rpath-link=./   objs/amcQw_d.o  _228_archive_1.so  SIM_l.o       rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+CPU time: .635 seconds to compile + .625 seconds to elab + .347 seconds to link
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP1_Full64; Runtime version X-2025.06-SP1_Full64;  Dec  2 12:17 2026
+--- Starting Test ---
+[TB] Time=36 | WR=1 RD=0 Data=41
+[TB] Time=56 | WR=1 RD=0 Data=f0
+PASS: Read matched. Data=41
+[TB] Time=76 | WR=0 RD=1 Data=07
+PASS: Read matched. Data=f0
+[TB] Time=96 | WR=1 RD=1 Data=72
+[TB] Time=116 | WR=1 RD=0 Data=cc
+PASS: Read matched. Data=72
+[TB] Time=136 | WR=1 RD=1 Data=de
+PASS: Read matched. Data=cc
+[TB] Time=156 | WR=0 RD=1 Data=db
+PASS: Read matched. Data=de
+[TB] Time=176 | WR=1 RD=1 Data=59
+PASS: Read matched. Data=59
+[TB] Time=196 | WR=1 RD=1 Data=3a
+[TB] Time=216 | WR=0 RD=1 Data=85
+PASS: Read matched. Data=3a
+[TB] Time=236 | WR=1 RD=1 Data=69
+[TB] Time=256 | WR=1 RD=0 Data=9d
+PASS: Read matched. Data=69
+[TB] Time=276 | WR=0 RD=1 Data=80
+PASS: Read matched. Data=9d
+[TB] Time=296 | WR=1 RD=1 Data=e4
+[TB] Time=316 | WR=1 RD=0 Data=1c
+PASS: Read matched. Data=e4
+[TB] Time=336 | WR=1 RD=1 Data=7d
+PASS: Read matched. Data=1c
+[TB] Time=356 | WR=0 RD=1 Data=87
+PASS: Read matched. Data=7d
+[TB] Time=376 | WR=1 RD=1 Data=8a
+[TB] Time=396 | WR=0 RD=0 Data=d4
+PASS: Read matched. Data=8a
+[TB] Time=416 | WR=1 RD=1 Data=f6
+--- Test Finished ---
+$finish called from file "testbench.sv", line 117.
+$finish at simulation time                  416
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 416 ns
+CPU Time:      0.450 seconds;       Data structure size:   0.0Mb
+Wed Dec  2 12:17:59 2026
+Finding VCD file...
+No *.vcd file found. EPWave will not open. Did you use '$dumpfile("dump.vcd"); $dumpvars;'?
+Done
